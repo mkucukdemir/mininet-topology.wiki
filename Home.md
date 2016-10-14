@@ -6,3 +6,4 @@ Three areas, five routers and one switch...
 ![](https://s17.postimg.org/dy9q4e0kf/ospf_Exercise_Topology.jpg)
 
 Each router runs quagga/ospfd service to advertise and share routing tables with their neighbor that makes every node reachable.
+In order to run routing services, you need to make some [configurations](https://github.com/mkucukdemir/mininet-topology/wiki/Quagga-Configurations).

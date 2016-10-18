@@ -6,7 +6,7 @@ Three areas, five routers and one switch...
 ![](https://s21.postimg.org/izh0uj65z/ospf_Exercise_Topology.jpg)
 
 Each router runs quagga/ospfd service to advertise and share routing tables with their neighbor that makes every node reachable.
-In order to run routing services, you need to do some [configurations](https://github.com/mkucukdemir/mininet-topology/wiki/Quagga-Configurations).
+In order to run routing services, you need to do some [configurations](https://github.com/mkucukdemir/mininet-topology/wiki/OSPF-Exercise-Configs).
 
 After network has been builded and started, you can use telnet protocol to connect ospfd service for management.
 
@@ -21,7 +21,7 @@ Two autonomous system, five routers...
 
 In this topology, you can observe iBGP and eBGP conversations between routers. Routers 1,2,3,4 in AS 5500 run quagga/ospfd service. Only r1, r4 and r5 start quagga/bgpd service.
 
-In order to run routing these services, follow [configurations](https://github.com/mkucukdemir/mininet-topology/wiki/Quagga-Configurations).
+In order to run routing these services, follow [configurations](https://github.com/mkucukdemir/mininet-topology/wiki/BGP-Exercise-Configs)
 
 After network has been builded and started, you can use telnet protocol to connect bgpd and ospfd service for management.
 

@@ -15,6 +15,15 @@ To find out pid-of-ospfd, you can use following command:
 
 	ps -ef | grep -v "grep" | grep /usr/lib/quagga/ospfd | awk '{print $2" "$10}'
 
+## BGP Exercise
+Two autonomous system, five routers...
+![](https://s15.postimg.org/prokyynej/bgp_Exercise_Topology.jpg)
+
+In this topology, you can observe iBGP and eBGP conversations between routers. Routers 1,2,3,4 in AS 5500 run quagga/ospfd service. Only r1, r4 and r5 start quagga/bgpd service.
+
+In order to run routing these services, follow [configurations](https://github.com/mkucukdemir/mininet-topology/wiki/Quagga-Configurations).
+
+After network has been builded and started, you can use telnet protocol to connect bgpd and ospfd service for management.
 
 ### References
 [1] [Quagga Tutorial](https://openmaniak.com/quagga.php)

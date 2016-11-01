@@ -30,5 +30,10 @@ In order to run routing these services, follow [configurations](https://github.c
 
 After network has been builded and started, you can use telnet protocol to connect bgpd and ospfd service for management.
 
+
+## Inter Autonomous System Routing
+To exercise both OSPF, iBGP and eBGP in Mininet the following topology will be implemented.
+![](https://s18.postimg.org/5j9zf7d61/inter_ASNetwork.png)
+
 ### References
 [1] [Quagga Tutorial](https://openmaniak.com/quagga.php)

@@ -162,6 +162,8 @@ ospfd-r4.conf
 	interface r4-eth2
 
 	router ospf
+		redistribute connected metric 200
+		redistribute bgp metric 200
 		network 10.1.24.2/24 area 24
 		network 10.1.34.2/24 area 34
 ## BGPd
@@ -172,6 +174,8 @@ bgpd-r4.conf
 	enable password en
 
 	router bgp 5500
+	  redistribute connected
+	  redistribute ospf
 	  neighbor 10.1.45.2 remote-as 6500
 	  neighbor 10.1.45.2 timers connect 5
 

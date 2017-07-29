@@ -1,4 +1,3 @@
-# mininet-topology
 In this repository you can find out different topologies written for mininet network emulator. Each python script refers a network topology in which some hosts or controllers manages some services, such as ospfd,bgpd etc.
 
 ## Double Host-Double Router Chain
